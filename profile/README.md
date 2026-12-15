@@ -5,7 +5,6 @@
 | Produto | O que é | Status |
 | --- | --- | --- |
 | [GaragemAqui](https://garagemaqui.com.br) | Aluguel de vagas de garagem por hora, ligando motoristas a quem tem uma vaga parada | Em breve |
-| [Finritmo](https://www.finritmo.com.br) | Planejamento financeiro pessoal e do casal | Em desenvolvimento |
 
 ## Contato
 
